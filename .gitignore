@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.DS_Store
+.env
+*.log
+venv/
+.env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+data/processed/
+logs/
+
+# Optional: ignore raw data if dataset is large/private
+# data/raw/
+
+# Optional: ignore trained models if large
+# models/*.pkl
+# models/*.joblib
